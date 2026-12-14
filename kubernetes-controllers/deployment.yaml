@@ -49,6 +49,6 @@ spec:
           preStop:
             exec:
               command: ["rm", "/homework/index.html"]
-        livenessProbe:
+        readinessProbe:
           exec:
             command: ["/bin/sh", "-c", "[ -f /homework/index.html ]"]
