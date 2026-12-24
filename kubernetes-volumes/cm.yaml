@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: homework-cm
+  namespace: homework
+data:
+  file: |
+    homeWorkPart: "4"
+    homeWorkTopic: "kubernetes-volumes"
